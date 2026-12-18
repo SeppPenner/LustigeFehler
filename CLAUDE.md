@@ -48,7 +48,7 @@ dotnet build src/LustigeFehler.sln -c Release
 There are no tests, there is no test project. A behaviour change is verified by publishing and
 starting the executable, and by looking at the message boxes it produces.
 
-- Single target framework `net10.0-windows`, no multi-targeting. `RuntimeIdentifiers` is `win-x64`.
+- Single target framework `net11.0-windows`, no multi-targeting. `RuntimeIdentifiers` is `win-x64`.
 - All build properties live directly in `src/LustigeFehler/LustigeFehler.csproj`. There is **no**
   `Directory.Build.props` in this repository.
 - `TreatWarningsAsErrors` is enabled, so every warning breaks the build, NuGet warnings (`NU****`)
